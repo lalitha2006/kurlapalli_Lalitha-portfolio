@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kurlapalli Lalitha Premium Portfolio Website</title>
+<meta name="description" content="Portfolio of Kurlapalli Lalitha, a B.Tech CSIT student and aspiring full stack developer exploring AI &amp; Machine Learning." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="grain-overlay"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<div class="loader" id="loader">
+  <div class="loader-text">LALITHA</div>
+  <div class="loader-bar"><span></span></div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="nav-logo">Lalitha<span class="dot">.</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+      <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+      <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+      <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+      <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+      <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+    </ul>
+
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <ul>
+    <li><a href="#home" class="mobile-link">Home</a></li>
+    <li><a href="#about" class="mobile-link">About</a></li>
+    <li><a href="#education" class="mobile-link">Education</a></li>
+    <li><a href="#skills" class="mobile-link">Skills</a></li>
+    <li><a href="#projects" class="mobile-link">Projects</a></li>
+    <li><a href="#contact" class="mobile-link">Contact</a></li>
+  </ul>
+  <a href="assets/resume/Kurlapalli_Lalitha_Resume.pdf" class="btn btn-solid" download>Download Resume</a>
+</div>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="hero-bg">
+    <canvas id="heroCanvas"></canvas>
+  </div>
+  <div class="hero-glow glow-1"></div>
+  <div class="hero-glow glow-2"></div>
+
+  <div class="hero-inner">
+    <div class="hero-left">
+      <p class="hero-greet reveal-line"><span>Hello, I'm</span></p>
+
+      <h1 class="hero-name">
+        <span class="line reveal-line">Kurlapalli Lalitha</span>
+      </h1>
+
+      <p class="hero-role reveal-line">Computer Science &amp; Information Technology Student</p>
+
+      <div class="hero-titles reveal-line">
+        <span class="title-pill">Aspiring Full Stack Developer</span>
+        <span class="title-pill outline">AI/ML Enthusiast</span>
+      </div>
+
+      <div class="hero-actions reveal-line">
+        <a href="#projects" class="btn btn-solid">View My Projects <i class="fa-solid fa-arrow-right"></i></a>
+        <a
+          href="/assets/resume/Kurlapalli_Lalitha_Resume.pdf"
+          class="hero-btn secondary"
+          target="_blank"
+          rel="noopener noreferrer"
+          >
+            Download Resume
+           <span>↓</span>
+          </a>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="hero-3d-caption">
+        <span class="pulse-dot"></span> interactive workspace
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-cue">
+    <span>Scroll</span>
+    <div class="scroll-line"><i></i></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+  <canvas id="aboutParticles"></canvas>
+
+  <div class="section-head reveal">
+    <span class="section-tag">01 — About</span>
+  </div>
+
+  <div class="about-grid">
+
+    <!-- LEFT -->
+    <div class="about-visual reveal">
+
+      <div class="about-frame">
+
+      <div class="about-photo">
+      <img
+          src="/assets/images/profile.jpg"
+          alt="Kurlapalli Lalitha"
+          class="profile-photo"
+        />
+
+       <div class="frame-corner tl"></div>
+      <div class="frame-corner br"></div>
+     </div>
+
+        <div class="about-badge">
+          <i class="fa-solid fa-graduation-cap"></i>
+
+          <div>
+            <strong>CGPA 9.46</strong>
+            <span>B.Tech CSIT</span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <!-- RIGHT -->
+    <div class="about-content reveal">
+
+      <span class="about-kicker">
+        Computer Science &amp; Information Technology
+      </span>
+
+      <h2 class="section-title">
+        A little about me
+      </h2>
+
+      <p class="about-text">
+        I am a B.Tech student specializing in Computer Science and Information Technology 
+        at Mohan Babu University. I enjoy building web applications and exploring
+        Artificial Intelligence and Machine Learning. I have hands-on experience with Java,
+        Python, HTML, CSS, React, MySQL, and Git, and I apply these skills through academic 
+        and personal projects. I am currently focused on strengthening my full-stack development 
+        skills and building practical software solutions.
+      </p>
+
+
+      <div class="about-highlights">
+
+        <div class="highlight-item">
+          <span class="highlight-label">Student</span>
+          <span class="highlight-value">B.Tech – CSIT</span>
+        </div>
+
+        <div class="highlight-item">
+          <span class="highlight-label">Focus</span>
+          <span class="highlight-value">Full Stack Development</span>
+        </div>
+
+        <div class="highlight-item">
+          <span class="highlight-label">Exploring</span>
+          <span class="highlight-value">AI &amp; Machine Learning</span>
+        </div>
+
+        <div class="highlight-item">
+          <span class="highlight-label">Goal</span>
+          <span class="highlight-value">
+            Start my software development career
+          </span>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="education">
+   <canvas id="educationParticles"></canvas>
+  <div class="section-head reveal">
+    <span class="section-tag">02 — Education</span>
+    <h2 class="section-title">Academic Journey</h2>
+  </div>
+
+  <div class="timeline">
+    <div class="timeline-line"></div>
+
+    <div class="timeline-item reveal">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <span class="timeline-year">2023 — 2027</span>
+        <h3>B.Tech – Computer Science and Information Technology</h3>
+        <p>Mohan Babu University</p>
+        <span class="timeline-score">CGPA: 9.46</span>
+      </div>
+    </div>
+
+    <div class="timeline-item reveal">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <span class="timeline-year">Intermediate</span>
+        <h3>MPC</h3>
+        <p>Sri Chaitanya Junior College</p>
+        <span class="timeline-score">98.2%</span>
+      </div>
+    </div>
+
+    <div class="timeline-item reveal">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <span class="timeline-year">SSC</span>
+        <h3>Secondary School Certificate</h3>
+        <p>Andhra Pradesh Model School</p>
+        <span class="timeline-score">96.17%</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="skills">
+  <canvas id="skillsParticles"></canvas>
+  <div class="section-head reveal">
+    <span class="section-tag">03 — Skills</span>
+    <h2 class="section-title">Tools &amp; Technologies</h2>
+    <p class="section-sub">Technologies I use and concepts I'm actively exploring.</p>
+  </div>
+
+  <div class="skills-grid">
+    <div class="skill-category reveal">
+      <h3><i class="fa-solid fa-code"></i> Programming</h3>
+      <div class="skill-tags">
+        <span class="skill-tag">Java</span>
+        <span class="skill-tag">Python</span>
+        <span class="skill-tag">C</span>
+      </div>
+    </div>
+
+    <div class="skill-category reveal">
+      <h3><i class="fa-solid fa-window-maximize"></i> Frontend</h3>
+      <div class="skill-tags">
+        <span class="skill-tag">HTML</span>
+        <span class="skill-tag">CSS</span>
+        <span class="skill-tag">JavaScript</span>
+        <span class="skill-tag">React.js</span>
+      </div>
+    </div>
+
+    <div class="skill-category reveal">
+      <h3><i class="fa-solid fa-database"></i> Database</h3>
+      <div class="skill-tags">
+        <span class="skill-tag">MySQL</span>
+      </div>
+    </div>
+
+    <div class="skill-category reveal">
+      <h3><i class="fa-solid fa-diagram-project"></i> Core</h3>
+      <div class="skill-tags">
+        <span class="skill-tag">Data Structures &amp; Algorithms</span>
+        <span class="skill-tag">DBMS</span>
+      </div>
+    </div>
+
+    <div class="skill-category reveal">
+      <h3><i class="fa-solid fa-toolbox"></i> Tools</h3>
+      <div class="skill-tags">
+        <span class="skill-tag">Git</span>
+        <span class="skill-tag">GitHub</span>
+        <span class="skill-tag">VS Code</span>
+        <span class="skill-tag">Postman</span>
+      </div>
+    </div>
+
+    <div class="skill-category reveal exploring">
+      <h3><i class="fa-solid fa-brain"></i> Exploring</h3>
+      <div class="skill-tags">
+        <span class="skill-tag glow">Artificial Intelligence</span>
+        <span class="skill-tag glow">Machine Learning</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="projects">
+  <canvas id="projectsParticles"></canvas>
+  <div class="section-head reveal">
+    <span class="section-tag">04 — Projects</span>
+    <h2 class="section-title">Selected Projects</h2>
+    <p class="section-sub">A few things I've built while learning and exploring technology.</p>
+  </div>
+
+  <div class="project-showcase reveal">
+    <div class="project-nav">
+      <button class="project-tab active" data-project="0">
+        <span class="tab-index">01</span>
+        <span class="tab-name">SentinelCore</span>
+      </button>
+      <button class="project-tab" data-project="1">
+        <span class="tab-index">02</span>
+        <span class="tab-name">Citizen Grievance Portal</span>
+      </button>
+      <button class="project-tab" data-project="2">
+        <span class="tab-index">03</span>
+        <span class="tab-name">Fake News Detection</span>
+      </button>
+    </div>
+
+    <div class="project-display">
+      <div class="project-visual">
+         <img
+          id="projectCanvas0"
+          src="/assets/images/sentinelcore.png"
+          alt="SentinelCore Asset Lifecycle Management System"
+          class="project-image project-canvas active"
+/>
+        <img
+  id="projectCanvas1"
+  src="assets/images/citizen-grievance.png"
+  alt="Citizen Grievance Management Portal"
+  class="project-image project-canvas"
+/>
+        <img
+  id="projectCanvas2"
+  src="assets/images/fake-news-detection.png"
+  alt="Fake News Detection Machine Learning Project"
+  class="project-image project-canvas"
+/>
+      </div>
+
+      <div class="project-info">
+        <div class="project-panel active" data-panel="0">
+          <span class="project-num">01</span>
+          <h3 class="project-title">SentinelCore</h3>
+          <p class="project-subtitle">Asset Lifecycle Management System</p>
+          <p class="project-desc">Developed a full-stack asset management system designed to
+      centralize organizational asset and employee information.
+      The platform simplifies asset tracking through structured
+      CRUD workflows and responsive user interfaces, connecting
+      the frontend, backend, and database into an integrated
+      end-to-end application.</p>
+          <div class="project-tech">
+            <span>React.js</span><span>Java</span><span>REST APIs</span><span>PostgreSQL</span>
+          </div>
+        </div>
+
+        <div class="project-panel" data-panel="1">
+          <span class="project-num">02</span>
+          <h3 class="project-title">Citizen Grievance Management Portal</h3>
+          <p class="project-desc">Developed a web application that enables citizens to register, track, and manage public grievances through a centralized platform. Implemented complaint submission, status tracking, and grievance management features with a user-friendly interface.</p>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>MySQL</span>
+          </div>
+        </div>
+
+        <div class="project-panel" data-panel="2">
+          <span class="project-num">03</span>
+          <h3 class="project-title">Fake News Detection</h3>
+          <p class="project-subtitle">Machine Learning Project</p>
+          <p class="project-desc">Developed a Machine Learning based project for identifying
+      potentially misleading or fake news content. The project
+      explores the application of machine learning techniques to
+      analyze news information and classify content based on its
+      likelihood of being unreliable.</p>
+          <div class="project-tech">
+            <span>Python</span><span>Machine Learning</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <canvas id="contactParticles"></canvas>
+  <div class="section-head reveal">
+    <span class="section-tag">05 — Contact</span>
+    <h2 class="section-title">Let's Connect</h2>
+    <p class="section-sub">Have an opportunity, idea, or just want to connect? Feel free to reach out.</p>
+  </div>
+
+  <div class="contact-grid">
+    <form class="contact-form reveal" id="contactForm" action="php/contact.php" method="POST">
+      <div class="form-row">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required>
+      </div>
+      <div class="form-row">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+      </div>
+      <div class="form-row">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Tell me about the opportunity or idea..." required></textarea>
+      </div>
+      <button type="submit" class="btn btn-solid magnetic">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+      <p class="form-status" id="formStatus"></p>
+    </form>
+
+    <div class="contact-info reveal">
+
+  <!-- Email -->
+  <a
+    href="mailto:kurlapallilalitha62@gmail.com"
+    class="contact-link"
+  >
+    <i class="fa-solid fa-envelope"></i>
+    <div>
+      <span>Email</span>
+      <strong>kurlapallilalitha62@gmail.com</strong>
+    </div>
+  </a>
+
+  <!-- LinkedIn -->
+  <a
+    href="https://www.linkedin.com/in/kurlapalli-lalitha-167389343/"
+    target="_blank"
+    rel="noopener"
+    class="contact-link"
+  >
+    <i class="fa-brands fa-linkedin-in"></i>
+    <div>
+      <span>LinkedIn</span>
+      <strong>/in/kurlapalli-lalitha-167389343</strong>
+    </div>
+  </a>
+
+  <!-- GitHub -->
+  <a
+    href="https://github.com/lalitha2006"
+    target="_blank"
+    rel="noopener"
+    class="contact-link"
+  >
+    <i class="fa-brands fa-github"></i>
+    <div>
+      <span>GitHub</span>
+      <strong>/lalitha2006</strong>
+    </div>
+  </a>
+
+  <!-- LeetCode -->
+  <a
+    href="https://leetcode.com/u/KurlapalliLalitha/"
+    target="_blank"
+    rel="noopener"
+    class="contact-link"
+  >
+    <svg
+      viewBox="0 0 24 24"
+      width="20"
+      height="20"
+      fill="currentColor"
+    >
+      <path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.53 5.442a1.375 1.375 0 0 0-.15 1.919l.01.012c.09.108.208.196.343.259l3.815 1.834-4.653 4.653a1.375 1.375 0 0 0 0 1.944l5.5 5.5a1.374 1.374 0 0 0 1.944 0l6.16-6.161a1.374 1.374 0 0 0 0-1.944l-1.944-1.944-5.188 5.188-3.556-3.556 8.72-8.72a1.374 1.374 0 0 0-1.944-1.944l-2.11 2.11-2.545-2.544 3.29-3.29A1.375 1.375 0 0 0 14.226.44 1.374 1.374 0 0 0 13.483 0z"/>
+    </svg>
+
+    <div>
+      <span>LeetCode</span>
+      <strong>/u/KurlapalliLalitha</strong>
+    </div>
+  </a>
+
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <p class="footer-credit">Designed &amp; Built by <span>Lalitha</span></p>
+    <p class="footer-copy">© 2026 Kurlapalli Lalitha</p>
+    <div class="footer-socials">
+
+  <a
+    href="https://github.com/lalitha2006"
+    target="_blank"
+    rel="noopener"
+    aria-label="GitHub"
+  >
+    <i class="fa-brands fa-github"></i>
+  </a>
+
+  <a
+    href="https://www.linkedin.com/in/kurlapalli-lalitha-167389343/"
+    target="_blank"
+    rel="noopener"
+    aria-label="LinkedIn"
+  >
+    <i class="fa-brands fa-linkedin-in"></i>
+  </a>
+
+  <a
+    href="https://leetcode.com/u/KurlapalliLalitha/"
+    target="_blank"
+    rel="noopener"
+    aria-label="LeetCode"
+  >
+    <svg
+      viewBox="0 0 24 24"
+      width="16"
+      height="16"
+      fill="currentColor"
+    >
+      <path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.53 5.442a1.375 1.375 0 0 0-.15 1.919l.01.012c.09.108.208.196.343.259l3.815 1.834-4.653 4.653a1.375 1.375 0 0 0 0 1.944l5.5 5.5a1.374 1.374 0 0 0 1.944 0l6.16-6.161a1.374 1.374 0 0 0 0-1.944l-1.944-1.944-5.188 5.188-3.556-3.556 8.72-8.72a1.374 1.374 0 0 0-1.944-1.944l-2.11 2.11-2.545-2.544 3.29-3.29A1.375 1.375 0 0 0 14.226.44 1.374 1.374 0 0 0 13.483 0z"/>
+    </svg>
+  </a>
+
+</div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.160.0/three.min.js"></script>
+<script src="js/three-scene.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

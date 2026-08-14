@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+/vendor/
+
+# Environment / secrets
+.env
+
+# XAMPP / local files
+xampp/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+
+# Temporary PHP test files
+php/test-db.php
+php/test-mail.php
